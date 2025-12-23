@@ -33,4 +33,4 @@ A desktop productivity app built with Python and Tkinter for managing tasks effi
 3. Run the app:
 
 ```bash
-python productivity_dashboard.py
+main.py
